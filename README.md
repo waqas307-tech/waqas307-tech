@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I am Waqas Ali
 
-<!--
-**waqas307-tech/waqas307-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering student in Pakistan, building small websites and one measurement-first home organization project.
 
-Here are some ideas to get you started:
+## FitFirst Home
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[FitFirst Home](https://fitfirsthome.app/) publishes small-space organization guides for renters and small apartments. Every guide starts with the exact inches you have, the clearance a product needs, and a plain skip-this-if line. Research based on published dimensions, no hands-on testing claims.
+
+Measure first. Buy once.
+
+Popular guides:
+- [Small Kitchen Countertop Organization](https://fitfirsthome.app/guides/small-kitchen-countertop-organization/)
+- [Utensil Drawer Dividers That Fit](https://fitfirsthome.app/guides/utensil-drawer-dividers-that-fit/)
+- [Small Entryway Organization, No Closet](https://fitfirsthome.app/guides/small-entryway-organization-no-closet.html)
+- [All 23 guides](https://fitfirsthome.app/guides/)
+
+## Also here
+- Portfolio: https://waqasaliweb.me/
+- Pinterest: https://www.pinterest.com/fitfirsthomeideas/
